@@ -2,10 +2,16 @@
 
 Journie is a premium, AI-powered travel booking assistant designed to streamline group travel consensus planning, monitor destination document requirements, and provide real-time, context-grounded travel assistance.
 
-The application adheres to a clean, professional travel-industry aesthetic (inspired by Booking.com and MakeMyTrip), featuring real travel photography, detailed status cards, and a robust emoji-free interface.
+The application adheres to a clean, professional travel-industry aesthetic (inspired by Booking.com and MakeMyATrip), featuring real travel photography, detailed status cards, and a robust emoji-free interface.
 
 ---
+## Live Demo
 
+**Try Journie:** [https://yourjournie.netlify.app/](https://yourjournie.netlify.app/)
+
+Explore the AI-powered travel assistant, group trip consensus planner, document risk monitor, and context-aware in-trip assistance.
+
+---
 ## Technical Stack
 
 ### Backend
